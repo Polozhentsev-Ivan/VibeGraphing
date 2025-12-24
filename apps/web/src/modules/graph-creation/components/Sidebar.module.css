@@ -1,0 +1,121 @@
+.sidebar {
+  width: 200px;
+  background: #f8f9fa;
+  border-right: 1px solid #ddd;
+  padding: 15px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  transition: width 0.3s ease, padding 0.3s ease;
+  position: relative;
+  flex-shrink: 0;
+  z-index: 10;
+}
+
+.sidebar.collapsed {
+  width: 40px;
+  padding: 15px 5px;
+}
+
+.toggleButton {
+  position: absolute;
+  top: 10px;
+  right: -12px;
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  background: white;
+  border: 1px solid #ddd;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  z-index: 100;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+  color: #666;
+}
+
+.toggleButton:hover {
+  background: #f0f0f0;
+  color: #333;
+}
+
+.sidebarContent {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  opacity: 1;
+  transition: opacity 0.2s;
+  min-width: 170px; 
+  overflow: hidden; 
+}
+
+.sidebar.collapsed .sidebarContent {
+  opacity: 0;
+  pointer-events: none;
+  visibility: hidden;
+}
+
+.description {
+  font-size: 14px;
+  color: #666;
+}
+
+.section h4 {
+  margin: 0 0 10px 0;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+
+.dndNode {
+  height: 60px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  background: white;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  cursor: grab;
+  font-size: 10px;
+  gap: 5px;
+  transition: all 0.2s;
+}
+
+.dndNode:hover {
+  border-color: #999;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+}
+
+.previewRect {
+  width: 30px;
+  height: 20px;
+  border: 1px solid #333;
+}
+
+.previewCircle {
+  width: 24px;
+  height: 24px;
+  border: 1px solid #333;
+  border-radius: 50%;
+}
+
+.previewDiamond {
+  width: 20px;
+  height: 20px;
+  border: 1px solid #333;
+  transform: rotate(45deg);
+}
+
+.previewRoundRect {
+  width: 30px;
+  height: 20px;
+  border: 1px solid #333;
+  border-radius: 8px;
+}

@@ -1,6 +1,9 @@
 node_modules/
 **/node_modules/
 
+graphExamples/
+**/graphExamples/
+
 dist/
 **/dist/
 dist-ssr/

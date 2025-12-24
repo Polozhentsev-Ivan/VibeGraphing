@@ -1,0 +1,57 @@
+.app {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.home-page {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  text-align: center;
+  padding: 2rem;
+}
+
+.home-page h1 {
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+  color: #333;
+}
+
+.home-page p {
+  font-size: 1.2rem;
+  color: #666;
+}
+
+.create-graph-page,
+.create-graph-page-with-toolbar,
+.analyze-graph-page {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  text-align: center;
+  padding: 2rem;
+}
+
+.workbench-layout,
+.chat-input,
+.chat-sidebar,
+.message-list,
+.reagraph-canvas,
+.graph-toolbar,
+.path-finder,
+.reactflow-canvas {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 200px;
+  border: 1px dashed #ccc;
+  margin: 1rem;
+  padding: 1rem;
+  border-radius: 4px;
+  color: #666;
+}
